@@ -1,0 +1,12 @@
+[project]
+name = "homework-3-expense-tracker"
+version = "1.0.0"
+description = "A small Python CLI for tracking personal expenses in JSON."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
